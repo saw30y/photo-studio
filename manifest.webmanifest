@@ -1,0 +1,1 @@
+{"name":"Photo Studio – Edit Resize Compress","short_name":"Photo Studio","start_url":"./","scope":"./","display":"standalone","background_color":"#f3f6fb","theme_color":"#172554","description":"Browser-based photo editor, exact-size compressor and passport photo maker.","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
